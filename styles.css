@@ -1,0 +1,67 @@
+@font-face {
+  font-family: "sans-serif";
+  src: url(./fonts/Roboto-VariableFont_wdth\wght.ttf);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #1c1c1c, #2e2e2e);
+  color: #eaeaea;
+  text-align: center;
+  font-family: "Roboto", sans-serif;
+  font-size: 30px;
+  background-image: url(https://t4.ftcdn.net/jpg/03/17/10/31/360_F_317103153_30l4TcizhBYAa9gkCJ95YMsDam2FVhGO.jpg);
+}
+
+h1,
+h2,
+h3 {
+  font-family: sans-serif;
+  src: url(./fonts/Orbitron-Bold.ttf);
+  text-transform: uppercase;
+  color: #ffb703;
+  margin-bottom: 10px;
+}
+
+a {
+  color: #00d9ff;
+}
+
+.pic img {
+  width: 300px;
+  height: 300px;
+  border: 3px solid #ffb703;
+  box-shadow: 0 0 15px rgba(255, 183, 3, 0.5);
+  margin: 20px auto;
+  display: block;
+  border-radius: 15%;
+}
+
+.profile {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px 10%;
+  flex-wrap: wrap;
+}
+
+.about, .projects, .skills {
+  background-color: #1a1a1a;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0 ,217, 235, 0.3);
+  flex: 1;
+  min-width: 315px;
+  max-width: 800px;
+  text-align: left;
+}
+
+.projects img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin: 10px 0;
+  box-shadow: 0 0 10px rgba(0, 217, 255, 0.2);
+
+}
